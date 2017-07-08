@@ -23,7 +23,7 @@ For an intro about dolmades check out http://dolmades.org
 ## Concepts
 * **Recipe:** singularity build spec to create a dolmade
 * **Dolmade:** singularity v2.3 and above container image, has at least one world-rwx location, preconfigured wine and some meta data (Icon, Description, ...)
-* **Ingredient:** basically anything which is covered by licensing and therefore cannot be integrated at build time such as ISO, MSI/EXE Installer,packed archives, RPMs/DEBs, digital content, sensitive data ...
+* **Ingredient:** basically anything which is covered by licensing and therefore cannot be integrated at build time such as native MS Dlls, ISO, MSI/EXE Installer,packed archives, RPMs/DEBs, digital content, sensitive data ...
 
 ## Modes
 * EXECUTION: immutable, ro - rw data is bind mounted
