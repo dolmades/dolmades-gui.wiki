@@ -1,0 +1,46 @@
+# Dolmades GUI Draft
+
+### Desired functionality Stage I
+* Targets End User
+* All dolmades run in user space
+* No GitHub account needed
+* Fetch a collection of online available images prepared on singularity hub/docker hub
+* Find a dolmade for an ingredient known to fit well
+* Rate a recipe<->ingredients combination
+* NO local modification of recipes
+* NO local bootstrap
+
+## Concepts
+* **Recipe:** singularity build spec to create a dolmade
+* **Dolmade:** singularity v2.3 and above container image, has at least one world-rwx location and some meta data (Icon, Description, ...)
+* **Ingredient:** basically anything which is covered by licensing and therefore cannot be integrated at build time such as ISO, MSI/EXE Installer,packed archives, RPMs/DEBs, digital content, sensitive data ...
+
+## Modes
+* EXECUTION: immutable, ro - rw data is bind mounted
+* INSTALLATION: rw-mounted - ingredients gets installed permanently, only needed once
+* SEARCH: find available dolmades
+** by key words 
+** by a sha256 sum of an ingredient
+** by a locally computed similarity score using ingredients
+* REPORT:
+** requires assignment of ingredients (if already known)
+** requires annotation of ingredients (if newly used)
+** specific to the installed set of ingredients
+** rate (recommend) 
+** comment on usability 
+** agree/disagree on existing comment
+ 
+## TODOs / Open questions
+* link from singularity hub container image to GitHub repo containing build spec
+* singularity per-container config (User binds, options...)
+* develop a similarity score for ingredients to either find an exact or close match between ingredients and dolmades
+* How to deal with non-terminating daemons (workaround: do a fsck after termination?)
+* REPORT MODE: is there a way to properly implement this utilizing existing services?
+* Can needed singularity functionality be linked directly in C++ from current singularity master? Guess so...
+* Can needed singularity functionality be utilized without setsuid? Just using user name space? Guess so, too...
+
+### How to achieve functionality
+* singularity exec (user space) functionality
+* Recipes - singularity build specs hosted on GitHub
+* GitHub API - retrieves a list of dolmades forks
+* Singularity Hub / Docker Hub -- serving as build server
