@@ -1,5 +1,8 @@
 # Dolmades GUI Draft
 
+### Rough sketch-up
+![GUI sketch-up](https://github.com/katakombi/dolmades-gui/raw/master/docs/GUI_sketch.png)
+
 ### Desired functionality Stage I
 * Targets End User
 * All dolmades run in user space
