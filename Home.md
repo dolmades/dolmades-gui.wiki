@@ -31,19 +31,10 @@ For an intro about dolmades check out http://dolmades.org
 * **Reproducibility:** be able to repeat a installation without going crazy over try&error by keeping as much as possible automated
 
 ## Modes
-* EXECUTION: immutable, ro - rw data is bind mounted
-* INSTALLATION: rw-mounted - ingredients gets installed permanently, only needed once
-* SEARCH: find available dolmades
-** by key words 
-** by a sha256 sum of an ingredient
-** by a locally computed similarity score using ingredients
-* REPORT:
-** requires assignment of ingredients (if already known)
-** requires annotation of ingredients (if newly used)
-** specific to the installed set of ingredients
-** rate (recommend) 
-** comment on usability 
-** agree/disagree on existing comment
+* **EXECUTION:** immutable, ro - rw data is bind mounted
+* **INSTALLATION:** rw-mounted - ingredients gets installed permanently, only needed once
+* **SEARCH:** find available dolmades by key words / by a sha256 sum of an ingredient / by a locally computed similarity score using ingredients
+* **REPORT:** is specific to the installed set of ingredients. User rates and comments on usability/functionality. Requires: assignment and/or annotation of ingredients
  
 ## TODOs / Open questions
 * link from singularity hub container image to GitHub repo containing build spec
