@@ -10,9 +10,9 @@ For an intro about dolmades check out http://dolmades.org
 * Targets End User
 * All dolmades run in user space
 * No GitHub account needed
-* User installs in the empty dolmade the ingredient(=software) he/she wants to use
 * Fetch a collection of online available images prepared on singularity hub/docker hub
 * Find a dolmade for an ingredient known to fit well
+* Install in the empty dolmade the ingredient(=software) he/she wants to use
 * Configurable windows profile (links externally)
 * Export: makes dolmade self-contained and writes as singularity.img
 * Import: let user import a readily-installed singularity.img
