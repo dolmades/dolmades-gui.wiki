@@ -10,15 +10,19 @@ For an intro about dolmades check out http://dolmades.org
 * Targets End User
 * All dolmades run in user space
 * No GitHub account needed
+* User installs in the empty dolmade the software he/she wants to use
 * Fetch a collection of online available images prepared on singularity hub/docker hub
 * Find a dolmade for an ingredient known to fit well
+* Configurable windows profile (links externally)
+* Export: makes dolmade self-contained and writes as singularity.img
+* Import: let user import a readily-installed dolmade
 * Rate a recipe<->ingredients combination
 * NO local modification of recipes
 * NO local bootstrap
 
 ## Concepts
 * **Recipe:** singularity build spec to create a dolmade
-* **Dolmade:** singularity v2.3 and above container image, has at least one world-rwx location and some meta data (Icon, Description, ...)
+* **Dolmade:** singularity v2.3 and above container image, has at least one world-rwx location, preconfigured wine and some meta data (Icon, Description, ...)
 * **Ingredient:** basically anything which is covered by licensing and therefore cannot be integrated at build time such as ISO, MSI/EXE Installer,packed archives, RPMs/DEBs, digital content, sensitive data ...
 
 ## Modes
