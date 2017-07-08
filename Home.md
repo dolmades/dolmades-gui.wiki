@@ -15,7 +15,7 @@ For an intro about dolmades check out http://dolmades.org
 * Find a dolmade for an ingredient known to fit well
 * Configurable windows profile (links externally)
 * Export: makes dolmade self-contained and writes as singularity.img
-* Import: let user import a readily-installed dolmade
+* Import: let user import a readily-installed singularity.img
 * Rate a recipe<->ingredients combination
 * NO local modification of recipes
 * NO local bootstrap
