@@ -25,6 +25,11 @@ For an intro about dolmades check out http://dolmades.org
 * **Dolmade:** singularity v2.3 and above container image, has at least one world-rwx location, preconfigured wine and some meta data (Icon, Description, ...)
 * **Ingredient:** basically anything which is covered by licensing and therefore cannot be integrated at build time such as native MS Dlls, ISO, MSI/EXE Installer,packed archives, RPMs/DEBs, digital content, sensitive data ...
 
+## Goals
+* Maximize freedom: separate strictly the free from the non-free stuff but make it as simple as it gets
+* Maintain stability: a software which once worked well should remain that way even if moved to another machine
+* Reproducibility: be able to repeat a installation without going crazy over try&error by keeping as much as possible automated
+
 ## Modes
 * EXECUTION: immutable, ro - rw data is bind mounted
 * INSTALLATION: rw-mounted - ingredients gets installed permanently, only needed once
